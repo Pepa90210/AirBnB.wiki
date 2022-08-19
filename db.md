@@ -1,0 +1,1 @@
+![airbnb_dbdiagram](https://user-images.githubusercontent.com/103540391/185677187-c0d2ba9d-2480-40f7-845f-b8f1387712bc.png)
