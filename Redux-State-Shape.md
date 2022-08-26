@@ -1,4 +1,4 @@
-`{
+{
   session: {
     user: {
       id: 4,
@@ -31,26 +31,6 @@
           id: 1,
           imageableId: 1,
           url: 'https://a0.muscache.com/im/pictures/miso/Hosting-698416124763471250/original/5be19617-ead3-41c7-8c27-2e0895453daa.jpeg'
-        },
-        {
-          id: 2,
-          imageableId: 1,
-          url: 'https://a0.muscache.com/im/pictures/miso/Hosting-698416124763471250/original/1e44799e-df14-4882-9fd7-77237d16adb2.jpeg'
-        },
-        {
-          id: 3,
-          imageableId: 1,
-          url: 'https://a0.muscache.com/im/pictures/miso/Hosting-698416124763471250/original/bb096d63-cbdb-4bfd-b0cb-842e61ecb791.jpeg'
-        },
-        {
-          id: 4,
-          imageableId: 1,
-          url: 'https://a0.muscache.com/im/pictures/miso/Hosting-698416124763471250/original/59f97b9f-a158-40bd-83f8-7b32735f66ac.jpeg'
-        },
-        {
-          id: 5,
-          imageableId: 1,
-          url: 'https://a0.muscache.com/im/pictures/miso/Hosting-698416124763471250/original/bf178ceb-fbf8-414d-8cee-e68c243b2d06.jpeg'
         }
       ],
       Owner: {
@@ -84,4 +64,3 @@
     }
   }
 }
-`
